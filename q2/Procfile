@@ -1,0 +1,4 @@
+web: python app.py
+up: python ../q/app.py
+selfw: python ../../../yb-a152-imp/contents/q/app.py
+gone: python ../q/none.py
