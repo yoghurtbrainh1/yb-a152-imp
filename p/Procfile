@@ -1,0 +1,3 @@
+web: node ../in/app.py
+selfok: python ../../../yb-a152-imp/contents/in/app.py
+gb: python ../../../../yoghurtbrain-v0-260908/yb-a152-gb/contents/a152-dir-gb/marker-gb.txt
