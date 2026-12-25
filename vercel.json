@@ -1,0 +1,39 @@
+{
+ "experimentalServices": {
+  "inok": {
+   "entrypoint": "in/app.py",
+   "runtime": "python",
+   "routePrefix": "/inok"
+  },
+  "inmiss": {
+   "entrypoint": "in/none.py",
+   "runtime": "python",
+   "routePrefix": "/inmiss"
+  },
+  "selfok": {
+   "entrypoint": "../../yb-a152-imp/contents/in/app.py",
+   "runtime": "python",
+   "routePrefix": "/selfok"
+  },
+  "selfmiss": {
+   "entrypoint": "../../yb-a152-imp/contents/in/none.py",
+   "runtime": "python",
+   "routePrefix": "/selfmiss"
+  },
+  "gb": {
+   "entrypoint": "../../../yoghurtbrain-v0-260908/yb-a152-gb/contents/a152-dir-gb/marker-gb.txt",
+   "runtime": "python",
+   "routePrefix": "/gb"
+  },
+  "gbmiss": {
+   "entrypoint": "../../../yoghurtbrain-v0-260908/yb-a152-gb/contents/a152-dir-gb/none.txt",
+   "runtime": "python",
+   "routePrefix": "/gbmiss"
+  },
+  "nx": {
+   "entrypoint": "../../../yoghurtbrain-v0-260908/yb-a152-none-q7w3k9x2/contents/a152-dir-gb/marker-gb.txt",
+   "runtime": "python",
+   "routePrefix": "/nx"
+  }
+ }
+}
